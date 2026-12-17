@@ -1,7 +1,7 @@
 Summary:	Kerberos realm enrollment service
 Name:		realmd
 Version:	0.16.3
-Release:	3
+Release:	4
 License:	LGPLv2+
 Group:		System/Configuration/Networking
 Url:		https://www.freedesktop.org/software/realmd/
@@ -43,7 +43,6 @@ applications that use %{name}.
 
 %prep
 %setup -q
-sed -i 's|/usr/bin/python|/usr/bin/python2|' build/tap-driver build/tap-gtester
 
 %build
 %serverbuild
